@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoCheese Donuts | Kelezatan Donat Premium</title>
+    <style>
+        /* --- Reset & Base Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcf8f2;
+            color: #4a3728;
+            line-height: 1.6;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: #ffffff;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #6f4e37;
+        }
+
+        .logo span {
+            color: #f4b41a;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4a3728;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f4b41a;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(135deg, #6f4e37 0%, #4a3728 100%);
+            color: white;
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #f3e9dc;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #f4b41a;
+            color: #4a3728;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: #e0a115;
+        }
+
+        /* --- Menu Section --- */
+        .menu-container {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .menu-container h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .menu-container h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #f4b41a;
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Menggunakan gambar placeholder berkualitas tinggi dari Unsplash */
+        .img-coklat {
+            background-image: url('https://images.unsplash.com/photo-1612240498936-65f5101365d2?auto=format&fit=crop&w=500&q=80');
+        }
+
+        .img-keju {
+            background-image: url('https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=500&q=80');
+        }
+
+        .img-mix {
+            background-image: url('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80');
+        }
+
+        .card-content {
+            padding: 25px;
+            text-align: left;
+        }
+
+        .card-content h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #e0a115;
+            margin-bottom: 15px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #4a3728;
+            color: #f3e9dc;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header>
+        <div class="logo">Choco<span>Cheese</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#kontak" onclick="alert('Hubungi kami via WhatsApp: 0812-3456-7890')">Hubungi Kami</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Kelembutan Donat, Kemewahan Rasa</h1>
+        <p>Dibuat segar setiap hari dengan coklat Belgia lumer dan keju cheddar melimpah yang gurih. Sensasi manis dan gurih dalam setiap gigitan!</p>
+        <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20donatnya" class="btn" target="_blank">Pesan Sekarang</a>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-container" id="menu">
+        <h2>Menu Andalan Kami</h2>
+        <div class="grid">
+            
+            <!-- Donat Coklat -->
+            <div class="card">
+                <div class="card-img img-coklat"></div>
+                <div class="card-content">
+                    <h3>Double Chocolate Dream</h3>
+                    <p class="price">Rp 10.000 / pcs</p>
+                    <p>Donat empuk dengan isian coklat lumer di dalam dan toping glazure coklat pekat khas Belgia di atasnya.</p>
+                </div>
+            </div>
+
+            <!-- Donat Keju -->
+            <div class="card">
+                <div class="card-img img-keju"></div>
+                <div class="card-content">
+                    <h3>Classic Cheese Blast</h3>
+                    <p class="price">Rp 11.000 / pcs</p>
+                    <p>Perpaduan krim susu lembut dan taburan keju cheddar parut premium yang melimpah dan gurih.</p>
+                </div>
+            </div>
+
+            <!-- Donat Mix Coklat Keju -->
+            <div class="card">
+                <div class="card-img img-mix"></div>
+                <div class="card-content">
+                    <h3>Choco-Cheese Supreme</h3>
+                    <p class="price">Rp 12.000 / pcs</p>
+                    <p>Pilihan terbaik untuk Anda yang menginginkan keduanya. Setengah coklat premium, setengah keju gurih.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ChocoCheese Donuts. Semua Hak Dilindungi.</p>
+        <p style="font-size: 12px; margin-top: 5px; color: #a89485;">Dibuat dengan ❤️ untuk pecinta donat.</p>
+    </footer>
+
+</body>
+</html>
